@@ -1,0 +1,12 @@
+locally run hannu paro vaney
+
+
+virutal environment create garne
+
+python3 -m venv venv
+source venv/bin/activate
+
+
+download requirements
+
+pip install -r requirements.txt

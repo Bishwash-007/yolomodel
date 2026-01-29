@@ -10,3 +10,5 @@ develop-eggs/
 dist/
 
 coco_dataset/
+
+*.pt
